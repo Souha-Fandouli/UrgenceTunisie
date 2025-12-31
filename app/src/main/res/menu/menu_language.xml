@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+        android:id="@+id/menu_language"
+        android:icon="@drawable/ic_language"
+        android:title="@string/language"
+        app:showAsAction="always">
+
+        <menu>
+            <item
+                android:id="@+id/lang_fr"
+                android:title="Français"
+                android:icon="@drawable/ic_flag_fr" />
+            <item
+                android:id="@+id/lang_ar"
+                android:title="العربية"
+                android:icon="@drawable/ic_flag_tn" />
+            <item
+                android:id="@+id/lang_en"
+                android:title="English"
+                android:icon="@drawable/ic_flag_gb" />
+        </menu>
+    </item>
+</menu>

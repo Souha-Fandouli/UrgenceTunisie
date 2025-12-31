@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Thème principal avec Material Components -->
+    <style name="Theme.UrgenceTunis" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <!-- Couleur primaire (bleu) -->
+        <item name="colorPrimary">#1976D2</item>
+        <item name="colorPrimaryVariant">#0D47A1</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+
+        <!-- Couleur secondaire (vert) -->
+        <item name="colorSecondary">#388E3C</item>
+        <item name="colorSecondaryVariant">#1B5E20</item>
+        <item name="colorOnSecondary">#FFFFFF</item>
+
+        <!-- Couleur de surface -->
+        <item name="colorSurface">#FFFFFF</item>
+        <item name="colorOnSurface">#212121</item>
+
+        <!-- Couleur d'arrière-plan -->
+        <item name="android:windowBackground">@color/background</item>
+        <item name="android:statusBarColor">?attr/colorPrimaryVariant</item>
+
+        <!-- Pour les boutons -->
+        <item name="materialButtonStyle">@style/Widget.MaterialComponents.Button</item>
+
+        <!-- Pour les cartes -->
+        <item name="materialCardViewStyle">@style/Widget.MaterialComponents.CardView</item>
+    </style>
+
+    <!-- Thème pour les écrans de démarrage -->
+    <style name="Theme.UrgenceTunis.Splash" parent="Theme.MaterialComponents.Light.NoActionBar">
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+    </style>
+
+    <!-- Style pour les boutons d'urgence -->
+    <style name="EmergencyButton" parent="Widget.MaterialComponents.Button">
+        <item name="android:layout_margin">8dp</item>
+        <item name="android:padding">16dp</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="cornerRadius">8dp</item>
+    </style>
+
+</resources>

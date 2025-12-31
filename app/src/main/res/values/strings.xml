@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Application -->
+    <string name="app_name">Urgence Tunisie</string>
+
+    <!-- Navigation -->
+    <string name="emergency">Urgence</string>
+    <string name="hospitals">Hôpitaux</string>
+    <string name="pharmacies">Pharmacies</string>
+    <string name="first_aid">Premiers Secours</string>
+    <string name="settings">Paramètres</string>
+    <string name="favorites">Favoris</string>
+
+    <!-- Login/Register -->
+    <string name="login">Se connecter</string>
+    <string name="register">S\'inscrire</string>
+    <string name="email">Email</string>
+    <string name="password">Mot de passe</string>
+    <string name="confirm_password">Confirmer le mot de passe</string>
+    <string name="full_name">Nom complet</string>
+    <string name="phone">Téléphone</string>
+    <string name="guest_mode">Mode invité</string>
+    <string name="guest_mode_activated">Mode invité activé</string>
+
+    <!-- Menu -->
+    <string name="profile">Profil</string>
+    <string name="logout">Déconnexion</string>
+    <string name="about">À propos</string>
+    <string name="language">Langue</string>
+    <string name="help">Aide</string>
+
+    <!-- Messages -->
+    <string name="welcome_message">Bienvenue %s</string>
+    <string name="guest_mode_welcome">Mode invité - Fonctionnalités limitées</string>
+    <string name="guest">Invité</string>
+    <string name="connected">Connecté</string>
+    <string name="not_connected">Non connecté</string>
+    <string name="profile_details">Email : %s\nStatut : %s</string>
+
+    <!-- Confirmations -->
+    <string name="confirm_logout">Voulez-vous vous déconnecter ?</string>
+    <string name="confirm_exit">Voulez-vous quitter l\'application ?</string>
+    <string name="confirm_exit_app">Voulez-vous vraiment quitter Urgence Tunisie ?</string>
+
+    <!-- Boutons -->
+    <string name="yes">Oui</string>
+    <string name="no">Non</string>
+    <string name="ok">OK</string>
+    <string name="exit">Quitter</string>
+    <string name="cancel">Annuler</string>
+    <string name="save">Enregistrer</string>
+    <string name="search">Rechercher</string>
+    <string name="call">Appeler</string>
+    <string name="map">Carte</string>
+    <string name="navigation">Navigation</string>
+
+    <!-- Erreurs -->
+    <string name="error_email_required">L\'email est requis</string>
+    <string name="error_email_invalid">Format d\'email invalide</string>
+    <string name="error_password_required">Le mot de passe est requis</string>
+    <string name="error_password_length">Le mot de passe doit contenir au moins 6 caractères</string>
+    <string name="error_fullname_required">Le nom complet est requis</string>
+    <string name="error_name_required">Le nom complet est requis</string>
+    <string name="error_phone_required">Le numéro de téléphone est requis</string>
+    <string name="error_phone_invalid">Numéro de téléphone invalide</string>
+    <string name="error_passwords_not_match">Les mots de passe ne correspondent pas</string>
+    <string name="error_password_mismatch">Les mots de passe ne correspondent pas</string>
+
+    <!-- Validation avancée -->
+    <string name="error_password_min_length">Le mot de passe doit contenir au moins 8 caractères</string>
+    <string name="error_password_uppercase">Le mot de passe doit contenir au moins une majuscule</string>
+    <string name="error_password_lowercase">Le mot de passe doit contenir au moins une minuscule</string>
+    <string name="error_password_number">Le mot de passe doit contenir au moins un chiffre</string>
+
+    <!-- Statut Login/Register -->
+    <string name="logging_in">Connexion en cours...</string>
+    <string name="creating_account">Création du compte...</string>
+    <string name="registering">Inscription en cours...</string>
+    <string name="login_success">Connexion réussie !</string>
+    <string name="register_success">Inscription réussie !</string>
+    <string name="login_failed">Échec de la connexion</string>
+
+    <!-- Mode Démo -->
+    <string name="demo_mode">Mode démo - Connexion simulée</string>
+    <string name="demo_mode_title">Mode Démo</string>
+    <string name="demo_mode_message">Serveur inaccessible. Voulez-vous utiliser le mode démo ?</string>
+    <string name="demo_login_success">Connexion en mode démo réussie</string>
+    <string name="demo_credentials">Utilisez :\nEmail : admin@example.com\nMot de passe : password</string>
+    <string name="demo_credentials_hint">Utilisez ces identifiants pour le mode démo :</string>
+
+    <!-- À propos -->
+    <string name="about_message">Urgence Tunisie v1.0\n\nApplication d\'urgence médicale pour la Tunisie.\n\nDéveloppée pour aider les citoyens à trouver rapidement les services d\'urgence.</string>
+
+    <!-- Langue -->
+    <string name="language_changed">Langue changée</string>
+
+    <!-- Numéros d\'urgence -->
+    <string name="medical_emergency">Urgence Médicale</string>
+    <string name="police">Police</string>
+    <string name="protection_civile">Protection Civile</string>
+    <string name="garde_nationale">Garde Nationale</string>
+
+    <!-- Liens de compte -->
+    <string name="no_account">Pas de compte ?</string>
+    <string name="register_here">Inscrivez-vous ici</string>
+    <string name="or">Ou</string>
+    <string name="continue_as_guest">Continuer en tant qu\'invité</string>
+    <string name="already_have_account">Vous avez déjà un compte ?</string>
+    <string name="login_here">Connectez-vous ici</string>
+
+    <!-- Main Activity -->
+    <string name="welcome">Bienvenue</string>
+    <string name="create_account">Créer un compte</string>
+
+    <!-- Validation téléphone -->
+    <string name="error_phone_format">Numéro de téléphone invalide. Format : +216XXXXXXXX</string>
+</resources>

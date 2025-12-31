@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Application -->
+    <string name="app_name">طوارئ تونس</string>
+
+    <!-- Navigation -->
+    <string name="emergency">الطوارئ</string>
+    <string name="hospitals">المستشفيات</string>
+    <string name="pharmacies">الصيدليات</string>
+    <string name="first_aid">الإسعافات الأولية</string>
+    <string name="settings">الإعدادات</string>
+    <string name="favorites">المفضلة</string>
+
+    <!-- Login/Register -->
+    <string name="login">تسجيل الدخول</string>
+    <string name="register">التسجيل</string>
+    <string name="email">البريد الإلكتروني</string>
+    <string name="password">كلمة المرور</string>
+    <string name="confirm_password">تأكيد كلمة المرور</string>
+    <string name="full_name">الاسم الكامل</string>
+    <string name="phone">الهاتف</string>
+    <string name="guest_mode">وضع الضيف</string>
+    <string name="guest_mode_activated">تم تفعيل وضع الضيف</string>
+
+    <!-- Menu -->
+    <string name="profile">الملف الشخصي</string>
+    <string name="logout">تسجيل الخروج</string>
+    <string name="about">حول</string>
+    <string name="language">اللغة</string>
+    <string name="help">المساعدة</string>
+
+    <!-- Messages -->
+    <string name="welcome_message">مرحباً %s</string>
+    <string name="guest_mode_welcome">وضع الضيف - ميزات محدودة</string>
+    <string name="guest">ضيف</string>
+    <string name="connected">متصل</string>
+    <string name="not_connected">غير متصل</string>
+    <string name="profile_details">البريد الإلكتروني: %s\nالحالة: %s</string>
+
+    <!-- Confirmations -->
+    <string name="confirm_logout">هل تريد تسجيل الخروج؟</string>
+    <string name="confirm_exit">هل تريد الخروج من التطبيق؟</string>
+    <string name="confirm_exit_app">هل تريد حقًا الخروج من طوارئ تونس؟</string>
+
+    <!-- أزرار -->
+    <string name="yes">نعم</string>
+    <string name="no">لا</string>
+    <string name="ok">موافق</string>
+    <string name="exit">خروج</string>
+    <string name="cancel">إلغاء</string>
+    <string name="save">حفظ</string>
+    <string name="search">بحث</string>
+    <string name="call">اتصال</string>
+    <string name="map">خريطة</string>
+    <string name="navigation">إرشادات</string>
+
+    <!-- أخطاء -->
+    <string name="error_email_required">البريد الإلكتروني مطلوب</string>
+    <string name="error_email_invalid">صيغة البريد الإلكتروني غير صالحة</string>
+    <string name="error_password_required">كلمة المرور مطلوبة</string>
+    <string name="error_password_length">يجب أن تحتوي كلمة المرور على 6 أحرف على الأقل</string>
+    <string name="error_fullname_required">الاسم الكامل مطلوب</string>
+    <string name="error_name_required">الاسم الكامل مطلوب</string>
+    <string name="error_phone_required">رقم الهاتف مطلوب</string>
+    <string name="error_phone_invalid">رقم الهاتف غير صالح</string>
+    <string name="error_passwords_not_match">كلمات المرور غير متطابقة</string>
+    <string name="error_password_mismatch">كلمات المرور غير متطابقة</string>
+
+    <!-- تحقق متقدم -->
+    <string name="error_password_min_length">يجب أن تحتوي كلمة المرور على 8 أحرف على الأقل</string>
+    <string name="error_password_uppercase">يجب أن تحتوي كلمة المرور على حرف كبير واحد على الأقل</string>
+    <string name="error_password_lowercase">يجب أن تحتوي كلمة المرور على حرف صغير واحد على الأقل</string>
+    <string name="error_password_number">يجب أن تحتوي كلمة المرور على رقم واحد على الأقل</string>
+
+    <!-- حالة تسجيل الدخول/التسجيل -->
+    <string name="logging_in">جاري تسجيل الدخول...</string>
+    <string name="creating_account">جاري إنشاء الحساب...</string>
+    <string name="registering">جاري التسجيل...</string>
+    <string name="login_success">تم تسجيل الدخول بنجاح!</string>
+    <string name="register_success">تم التسجيل بنجاح!</string>
+    <string name="login_failed">فشل تسجيل الدخول</string>
+
+    <!-- وضع التجربة -->
+    <string name="demo_mode">وضع التجربة - تسجيل دخول محاكى</string>
+    <string name="demo_mode_title">وضع التجربة</string>
+    <string name="demo_mode_message">الخادم غير متاح. هل تريد استخدام وضع التجربة؟</string>
+    <string name="demo_login_success">تم تسجيل الدخول بنجاح في وضع التجربة</string>
+    <string name="demo_credentials">استخدم:\nالبريد: admin@example.com\nكلمة المرور: password</string>
+    <string name="demo_credentials_hint">استخدم هذه البيانات للتجربة:</string>
+
+    <!-- حول -->
+    <string name="about_message">طوارئ تونس الإصدار 1.0\n\nتطبيق الطوارئ الطبية لتونس.\n\nتم تطويره لمساعدة المواطنين في العثور السريع على خدمات الطوارئ.</string>
+
+    <!-- اللغة -->
+    <string name="language_changed">تم تغيير اللغة</string>
+
+    <!-- أرقام الطوارئ -->
+    <string name="medical_emergency">الطوارئ الطبية</string>
+    <string name="police">الشرطة</string>
+    <string name="protection_civile">الحماية المدنية</string>
+    <string name="garde_nationale">الحرس الوطني</string>
+
+    <!-- روابط الحساب -->
+    <string name="no_account">ليس لديك حساب؟</string>
+    <string name="register_here">سجل هنا</string>
+    <string name="or">أو</string>
+    <string name="continue_as_guest">المتابعة كضيف</string>
+    <string name="already_have_account">هل لديك حساب بالفعل؟</string>
+    <string name="login_here">سجل دخولك هنا</string>
+
+    <!-- النشاط الرئيسي -->
+    <string name="welcome">مرحبًا</string>
+    <string name="create_account">إنشاء حساب</string>
+
+    <!-- تحقق الهاتف -->
+    <string name="error_phone_format">رقم الهاتف غير صالح. التنسيق: +216XXXXXXXX</string>
+</resources>
